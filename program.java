@@ -1,5 +1,5 @@
 public class program {
 	public static void main(String[] args){
-		System.out.println("Hi World");
+		System.out.println("Hey World");
 }
 }
